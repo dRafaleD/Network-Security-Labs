@@ -69,6 +69,7 @@ The goal is to understand how networks work before moving into security analysis
 - [Day 55 — Flow Rate Normalization and Missing Intervals](labs/55-flow-rate-normalization-and-missing-intervals/notes.md)
 - [Day 56 — Weighted Flow Rates and Coverage Reporting](labs/56-weighted-flow-rates-and-coverage-reporting/notes.md)
 - [Day 57 — Flow Window Coverage and Overlap](labs/57-flow-window-coverage-and-overlap/notes.md)
+- [Day 58 — Flow Window Gaps and Observation Limits](labs/58-flow-window-gaps-and-observation-limits/notes.md)
 
 ## Learning path
 
@@ -145,6 +146,7 @@ Amaç güvenlik analizine geçmeden önce ağların nasıl çalıştığını an
 - [Gün 55 — Akış Hızı Normalizasyonu ve Eksik Aralıklar](labs/55-flow-rate-normalization-and-missing-intervals/notes.tr.md)
 - [Gün 56 — Ağırlıklı Akış Hızları ve Kapsama Raporu](labs/56-weighted-flow-rates-and-coverage-reporting/notes.tr.md)
 - [Gün 57 — Akış Penceresi Kapsaması ve Örtüşme](labs/57-flow-window-coverage-and-overlap/notes.tr.md)
+- [Gün 58 — Akış Penceresi Boşlukları ve Gözlem Sınırları](labs/58-flow-window-gaps-and-observation-limits/notes.tr.md)
 
 ## Öğrenme yolu
 
@@ -154,8 +156,7 @@ Amaç güvenlik analizine geçmeden önce ağların nasıl çalıştığını an
 
 Aktif ağ güvenliği çalışmalarını yalnızca sahibi olduğunuz veya test etmek için açık izin aldığınız sistem ve ağlarda gerçekleştirin.
 
-
 ## Latest lab
 
-- **Day 57 — Flow Window Coverage and Overlap**
-- [English notes](labs/57-flow-window-coverage-and-overlap/notes.md) · [Türkçe notlar](labs/57-flow-window-coverage-and-overlap/notes.tr.md) · [Python exercise](labs/57-flow-window-coverage-and-overlap/window_coverage.py)
+- **Day 58 — Flow Window Gaps and Observation Limits**
+- [English notes](labs/58-flow-window-gaps-and-observation-limits/notes.md) · [Türkçe notlar](labs/58-flow-window-gaps-and-observation-limits/notes.tr.md) · [Exercise](labs/58-flow-window-gaps-and-observation-limits/flow_gaps.py)
