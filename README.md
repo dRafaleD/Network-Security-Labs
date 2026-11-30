@@ -70,6 +70,7 @@ The goal is to understand how networks work before moving into security analysis
 - [Day 56 — Weighted Flow Rates and Coverage Reporting](labs/56-weighted-flow-rates-and-coverage-reporting/notes.md)
 - [Day 57 — Flow Window Coverage and Overlap](labs/57-flow-window-coverage-and-overlap/notes.md)
 - [Day 58 — Flow Window Gaps and Observation Limits](labs/58-flow-window-gaps-and-observation-limits/notes.md)
+- [Day 59 — Counter Deltas and Reset Boundaries](labs/59-counter-deltas-and-reset-boundaries/notes.md)
 
 ## Learning path
 
@@ -147,6 +148,7 @@ Amaç güvenlik analizine geçmeden önce ağların nasıl çalıştığını an
 - [Gün 56 — Ağırlıklı Akış Hızları ve Kapsama Raporu](labs/56-weighted-flow-rates-and-coverage-reporting/notes.tr.md)
 - [Gün 57 — Akış Penceresi Kapsaması ve Örtüşme](labs/57-flow-window-coverage-and-overlap/notes.tr.md)
 - [Gün 58 — Akış Penceresi Boşlukları ve Gözlem Sınırları](labs/58-flow-window-gaps-and-observation-limits/notes.tr.md)
+- [Gün 59 — Sayaç Farkları ve Sıfırlanma Sınırları](labs/59-counter-deltas-and-reset-boundaries/notes.tr.md)
 
 ## Öğrenme yolu
 
@@ -158,5 +160,5 @@ Aktif ağ güvenliği çalışmalarını yalnızca sahibi olduğunuz veya test e
 
 ## Latest lab
 
-- **Day 58 — Flow Window Gaps and Observation Limits**
-- [English notes](labs/58-flow-window-gaps-and-observation-limits/notes.md) · [Türkçe notlar](labs/58-flow-window-gaps-and-observation-limits/notes.tr.md) · [Exercise](labs/58-flow-window-gaps-and-observation-limits/flow_gaps.py)
+- **Day 59 — Counter Deltas and Reset Boundaries**
+- [English notes](labs/59-counter-deltas-and-reset-boundaries/notes.md) · [Türkçe notlar](labs/59-counter-deltas-and-reset-boundaries/notes.tr.md) · [Exercise](labs/59-counter-deltas-and-reset-boundaries/counter_review.py) · [Regression tests](labs/59-counter-deltas-and-reset-boundaries/test_lab.py)
