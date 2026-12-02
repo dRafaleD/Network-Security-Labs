@@ -72,6 +72,7 @@ The goal is to understand how networks work before moving into security analysis
 - [Day 58 — Flow Window Gaps and Observation Limits](labs/58-flow-window-gaps-and-observation-limits/notes.md)
 - [Day 59 — Counter Deltas and Reset Boundaries](labs/59-counter-deltas-and-reset-boundaries/notes.md)
 - [Day 60 — Counter Wrap and Ambiguous Deltas](labs/60-counter-wrap-and-ambiguous-deltas/notes.md)
+- [Day 61 — Counter Rate Bounds and Sampling](labs/61-counter-rate-bounds-and-sampling/notes.md)
 
 ## Learning path
 
@@ -151,6 +152,7 @@ Amaç güvenlik analizine geçmeden önce ağların nasıl çalıştığını an
 - [Gün 58 — Akış Penceresi Boşlukları ve Gözlem Sınırları](labs/58-flow-window-gaps-and-observation-limits/notes.tr.md)
 - [Gün 59 — Sayaç Farkları ve Sıfırlanma Sınırları](labs/59-counter-deltas-and-reset-boundaries/notes.tr.md)
 - [Gün 60 — Sayaç Taşması ve Belirsiz Farklar](labs/60-counter-wrap-and-ambiguous-deltas/notes.tr.md)
+- [Gün 61 — Sayaç Hız Sınırları ve Örnekleme](labs/61-counter-rate-bounds-and-sampling/notes.tr.md)
 
 ## Öğrenme yolu
 
@@ -162,5 +164,5 @@ Aktif ağ güvenliği çalışmalarını yalnızca sahibi olduğunuz veya test e
 
 ## Latest lab
 
-- **Day 60 — Counter Wrap and Ambiguous Deltas**
-- [English notes](labs/60-counter-wrap-and-ambiguous-deltas/notes.md) · [Türkçe notlar](labs/60-counter-wrap-and-ambiguous-deltas/notes.tr.md) · [Exercise](labs/60-counter-wrap-and-ambiguous-deltas/lab.py) · [Regression tests](labs/60-counter-wrap-and-ambiguous-deltas/test_lab.py)
+- **Day 61 — Counter Rate Bounds and Sampling**
+- [English notes](labs/61-counter-rate-bounds-and-sampling/notes.md) · [Türkçe notlar](labs/61-counter-rate-bounds-and-sampling/notes.tr.md) · [Exercise](labs/61-counter-rate-bounds-and-sampling/lab.py) · [Regression tests](labs/61-counter-rate-bounds-and-sampling/test_lab.py)
